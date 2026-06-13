@@ -1,0 +1,9 @@
+{
+  "name": "kazap-dev-kit",
+  "version": "0.1.0",
+  "description": "Kit de desenvolvimento Kazap — skills de análise de impacto, review e PR, com hooks de segurança e formatação automática",
+  "author": {
+    "name": "Bruno Faboci",
+    "email": "bruno@kazap.com.br"
+  }
+}

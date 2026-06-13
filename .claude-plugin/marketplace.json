@@ -1,0 +1,11 @@
+{
+  "name": "kazap",
+  "owner": { "name": "Bruno Faboci" },
+  "plugins": [
+    {
+      "name": "kazap-dev-kit",
+      "source": "./",
+      "description": "Plugin Claude Code com as ferramentas de desenvolvimento padrão Kazap"
+    }
+  ]
+}
